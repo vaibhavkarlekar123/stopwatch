@@ -1,0 +1,41 @@
+body{
+    padding: 0;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+#container{
+    height: 400px;
+    width: 500px;
+    background-color: rgb(230, 247, 44);
+    border: 3px rgb(255, 253, 253) solid;
+    border-radius: 5px;
+    text-align: center;
+    font-size: 2rem;
+
+
+}
+
+#start,#restart{
+    margin-left: 10px;
+    margin-right: 10px;
+    height: 2rem;
+    width: 4rem;
+    font-size: 1rem;
+    color: azure;
+    background-color: green;
+    
+}
+#stop{
+    background-color: red;
+    height: 2rem;
+    width: 3rem;
+    font-size: 1rem;
+     margin-left: 10px;
+    margin-right: 10px;
+     color: azure;
+}
